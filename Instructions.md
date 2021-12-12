@@ -1,4 +1,3 @@
-**Instructions**
 1. Make sure your Steam profile is public.
 2. `pip install -r requirements.txt`
 3.  `python ./swc.py -i={steam ID}`
