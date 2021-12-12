@@ -12,5 +12,5 @@
     * [`failed_deductions.txt`](../blob/master/output/failed_deductions.txt): stores the items that do not have a meaningful enough release date, or have a release string that is too complicated to parse.
     * [`wishlist_history_chart.png`](../blob/master/output/wishlist_history_chart.png): a line chart that shows the trend of the wishlist. What gets displayed here also depends on data in [`history.json`](../blob/master/output/history.json).
     * [`wishlist_history_stack_plot.png`](../blob/master/output/wishlist_history_chart.png): a stack plot that shows the trend of the wishlist. What gets displayed here also depends on data in [`history.json`](../blob/master/output/history.json).
-5. You may refer to the [workflow yml file](../blob/master/.github/workflows/analyze-wishlist.yml) in this repo, to automatically run the script on schedule.
+5. Refer to the [workflow yml file](../blob/master/.github/workflows/analyze-wishlist.yml) in this repo, to automatically run the script on schedule.
 6. If you choose to publish the `.ICS` file, such as on GitHub, you may then have your calendar app subscribe to that file. Effectively what you get is a calendar that syncs with the release dates of the items on your wishlist.
